@@ -1,0 +1,32 @@
+###
+GET http://localhost:8080/seats
+
+###
+POST http://localhost:8080/purchase
+Content-Type: application/json
+
+{
+  "row": 1,
+  "column": 1
+}
+
+###
+POST http://localhost:8080/purchase
+Content-Type: application/json
+
+{
+  "row": 5,
+  "column": 2
+}
+
+###
+POST http://localhost:8080/return
+Content-Type: application/json
+
+{
+  "token": "3e025a22-350d-4b8b-93ac-b5c231f350d1"
+}
+
+###
+GET http://localhost:8080/stats?
+    password=PASSSS
